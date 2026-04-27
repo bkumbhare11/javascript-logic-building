@@ -35,5 +35,5 @@ The problems are organized into three levels based on the complexity of logic:
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)[Your-Username]/coding-questions.git
+   git clone [https://github.com/bkumbhare11/javascript-logic-building.git]
    ```
